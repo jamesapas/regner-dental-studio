@@ -22,6 +22,6 @@ To change the receiving inbox, create a new Web3Forms access key for that email 
 ## Before publishing
 
 - Replace the dentist portrait placeholder with an authorized photo.
-- Verify the clinic location (the PDF only states Zurich, Switzerland), contact email (the PDF lists `hello@regnerdental@gmail.com`, which appears malformed), phone number, operating hours, and PHP sample prices.
+- Verify the clinic location (the PDF only states Cebu City, Philippines), contact email (the PDF lists `hello@regnerdental@gmail.com`, which appears malformed), phone number, operating hours, and PHP sample prices.
 - Replace the Unsplash sample photography with licensed/approved clinic photos.
 - The source describes the clinic as a *concept*, not a verified operating practice. Confirm all public-facing claims with the owner.

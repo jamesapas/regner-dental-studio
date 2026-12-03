@@ -18,7 +18,7 @@ export default async function Image(){
           <span>DENTAL STUDIO</span>
         </div>
         <div style={{fontSize:40,fontStyle:'italic',color:'#553C36',marginTop:24}}>Creating Smiles That Last</div>
-        <div style={{fontSize:22,color:'#553C36',marginTop:40,letterSpacing:'0.2em',textTransform:'uppercase'}}>Zurich, Switzerland</div>
+        <div style={{fontSize:22,color:'#553C36',marginTop:40,letterSpacing:'0.2em',textTransform:'uppercase'}}>Cebu City, Philippines</div>
       </div>
       <img src={src} alt="" width={528} height={630} style={{width:'44%',height:'100%',objectFit:'cover'}}/>
     </div>,
